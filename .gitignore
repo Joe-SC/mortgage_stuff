@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+data/raw/
+# redistribution terms unconfirmed (see data/SOURCES.md); not used by any study
+data/gbpusd_boe_month_end.csv
+data/gbpusd_boe_monthly_average.csv
+data/private_rents_greater_london_hansard_1998.csv
+data/london_rent_levels_voa_ons_prms.csv
